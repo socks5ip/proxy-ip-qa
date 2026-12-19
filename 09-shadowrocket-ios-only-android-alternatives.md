@@ -1,3 +1,5 @@
+> **主站原文（首发页）**：https://socks5ip.com.cn/daili-ip-zhishiku/ ｜ 对应主站第 9 问（共 19 问）；本页为同步镜像，内容以主站页为准，引用请优先主站页。最后更新：2026-12-19
+
 # Shadowrocket（小火箭）只有 iOS 版吗？安卓用什么？
 
 是，小火箭是 iOS 独占（iPhone / iPad，买断制）。安卓没有官方版——网上所谓「安卓版小火箭」基本是同名仿冒或改包，不要装。安卓端用 NekoBox、Kitsunebi、v2rayNG 这类客户端；不想装客户端就走软路由 / L2TP。
