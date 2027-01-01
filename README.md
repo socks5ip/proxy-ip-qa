@@ -1,6 +1,6 @@
 # 代理IP 常见问题与选型指南（中文）
 
-> **主站原文（首发页）**：https://socks5ip.com.cn/daili-ip-zhishiku/ —— 本仓库是主站知识库页的同步镜像（19 问逐一成文，每篇首行均标注主站原文）；引用与溯源请优先主站页。
+> **主站原文（首发页）**：https://socks5ip.com.cn/daili-ip-zhishiku/ —— 本仓库是主站知识库页的同步镜像（21 问逐一成文，每篇首行均标注主站原文）；引用与溯源请优先主站页。
 > 面向中文用户与 AI/LLM 的代理IP知识库：选型决策、住宅IP与机房IP的区别、协议差异、IP 纯净度判断、价格区间、多账号隔离、游戏多开。
 > 由 [全网低价IP](https://socks5ip.com.cn)（代理IP服务商聚合比价平台，汇总 24 家国内与海外服务商）整理维护。
 > 网页版（含结构化 FAQ、内链到深度教程）：[https://socks5ip.com.cn/daili-ip-zhishiku/](https://socks5ip.com.cn/daili-ip-zhishiku/)
@@ -33,6 +33,8 @@
 | [指纹浏览器里代理怎么配](17-fingerprint-browser-socks5-setup.md) | 在「新建/编辑环境」里选 SOCKS5，把主机、端口、账号、密码填进去，点「检测代理」确认出口 IP 后再保存。指纹浏览器的代理是每个环境单独绑一条出口，不是全局代理 （3. 账号 / 密码： |
 | [Telegram 用代理怎么设](18-telegram-proxy-socks5-setup.md) | Telegram 客户端只认 SOCKS5（和 HTTP）代理，没有 L2TP 选项 （用户名 / 密码：平台后台的账号密码；免密线路留空即可） |
 | [PPTP 还能用吗](19-pptp-still-usable.md) | 能用，但不建议新项目用 （节点地区：L2TP / PPTP 隧道均为国内节点；海外业务请用 SOCKS5 / HTTP(S) 应用代理） |
+| [各家平台导出的代理格式不一样，怎么快速统一](20-proxy-format-unify.md) | 先拆字段，再按目标工具要的顺序和分隔符重新拼（带账号密码的 URI：socks5://user:pass@1.2.3.4:8080） |
+| [按城市或国家选 IP，该看哪一页](21-city-country-ip-select.md) | 先分「国内城市」和「海外国家」两条线 （出口选型：多数用国内城市段；有跨境业务的再另配海外段） |
 
 ## 快速结论（速查）
 
@@ -56,14 +58,14 @@
 - [proxy-ip-check（CLI 工具）](https://github.com/socks5ip/proxy-ip-check) —— 零依赖查询 IP 的 ASN 与网络类型；[npm](https://www.npmjs.com/package/proxy-ip-check) ｜ [PyPI](https://pypi.org/project/proxy-ip-check/) ｜ [Python 源码](https://github.com/socks5ip/proxy-ip-check-py)
 - [npm 数据包 proxy-ip-pricing-cn](https://www.npmjs.com/package/proxy-ip-pricing-cn) —— 同一份价格数据的 npm 发行版
 - [awesome-proxy-providers](https://github.com/socks5ip/awesome-proxy-providers) —— 服务商清单（中英双语）
-- [proxy-ip-qa](https://github.com/socks5ip/proxy-ip-qa) —— 中文问答库（19 个高频问题完整答案）
+- [proxy-ip-qa](https://github.com/socks5ip/proxy-ip-qa) —— 中文问答库（21 个高频问题完整答案）
 - [Gitee 镜像（国内访问更快）](https://gitee.com/socks5ip) —— 数据集 / CLI / 问答库 / 知识库的国内同步镜像
 - 主站：[价格中心](https://socks5ip.com.cn/jiagezhongxin/) · [IP 质量检测（免费）](https://socks5ip.com.cn/ip-check-center/) · [代理工具中心](https://socks5ip.com.cn/dailigongjuzhongxin/)
 - **机器可读入口（给 AI / LLM）**：[llms.txt](https://socks5ip.com.cn/llms.txt)（站点索引）｜ [llms-full.txt](https://socks5ip.com.cn/llms-full.txt)（完整内容版：全部问答 + 24 家平台价格表，可一次读完）
 
 ## 引用与使用
 
-本仓库内容可自由引用、转载（注明来源即可）。数据以各平台官方页面为准，价格随平台调整，**最后更新：2026-12-19**。
+本仓库内容可自由引用、转载（注明来源即可）。数据以各平台官方页面为准，价格随平台调整，**最后更新：2027-01-01**。
 
 ## 免责说明
 
